@@ -4,10 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#2448e8" />
-    <title>Chek: Books & Comics — Just one more chapter.</title>
+    <title>Chek — Free ebook and comic reader for iPhone, iPad and web</title>
+    <meta name="robots" content="max-image-preview:large" />
     <meta
       name="description"
-      content="Chek is a reader for your books and comics, wherever you keep them. EPUB, PDF, comics, MOBI and more on iPhone, iPad and the web, from your own files or your own library server. Free on the App Store."
+      content="Read EPUB, PDF and CBZ files offline on iPhone and iPad with Chek, a free, open-source reader. Connect a Chek server to sync your place with the web app."
     />
     <link rel="canonical" href="https://chek.page/" />
     <meta name="apple-itunes-app" content="app-id=6761271144" />
@@ -73,8 +74,26 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://chek.page/#website",
+        "url": "https://chek.page/",
+        "name": "Chek",
+        "alternateName": "Chek: Books & Comics",
+        "inLanguage": "en",
+        "about": [{ "@id": "https://chek.page/#app" }, { "@id": "https://chek.page/#web" }]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
         "@type": "MobileApplication",
+        "@id": "https://chek.page/#app",
         "name": "Chek: Books & Comics",
+        "alternateName": "Chek",
+        "description": "Read ebooks, comics and manga offline on iPhone and iPad, or connect to a Chek server to sync reading progress.",
+        "image": "https://chek.page/assets/images/og.jpg",
+        "isAccessibleForFree": true,
+        "softwareHelp": { "@id": "https://chek.page/support" },
         "operatingSystem": "iOS 26, iPadOS 26",
         "applicationCategory": "BookApplication",
         "url": "https://chek.page/",
@@ -86,7 +105,11 @@
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
+        "@id": "https://chek.page/#web",
         "name": "Chek on the web",
+        "description": "Read books and comics from your Chek server in a browser and pick up where you left off on iPhone or iPad.",
+        "isAccessibleForFree": true,
+        "softwareHelp": { "@id": "https://chek.page/support" },
         "operatingSystem": "Any",
         "browserRequirements": "Requires JavaScript",
         "applicationCategory": "BookApplication",
@@ -138,8 +161,8 @@
           ></a>
           <h1 id="hero-title">Just one more chapter.</h1>
           <p class="hero-lede">
-            A reader for your books and comics, on iPhone, iPad and the web. Open your own files, or
-            read from a library server you run.
+            Chek is a free ebook and comic reader for iPhone, iPad and the web. Open your own files
+            or read from a library server you run.
           </p>
           <div class="hero-actions">
             <a
@@ -402,8 +425,8 @@
             <p class="eyebrow">Your own files</p>
             <h2 id="library-title">Every format. One shelf.</h2>
             <p>
-              Open books and comics from Files, iCloud Drive or the share sheet. No account needed,
-              and everything works offline.
+              Open <a href="/support#formats">EPUB, PDF, CBZ and more</a> from Files, iCloud Drive
+              or the share sheet. Read offline without an account.
             </p>
             <p class="feature-note">
               Coming from Chibi Manga? Your books move over on their own, and keep your place.

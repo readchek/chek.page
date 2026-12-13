@@ -1,0 +1,18 @@
+# Chek
+
+> Chek is a free, open-source ebook, comic and manga reader for iPhone, iPad and the web.
+
+On iPhone and iPad, you can import and read files offline without an account. The web reader connects to a Chek server. Reading progress for books on that server syncs across devices.
+
+## Reading with Chek
+
+- [Chek](https://chek.page/): Features, screenshots and app downloads.
+- [File formats and imports](https://chek.page/support#formats): EPUB, PDF, CBZ, CBT, MOBI, AZW3, FB2, plain text and Markdown on iPhone and iPad.
+- [Server setup](https://chek.page/support#servers): Connect Komga or Kavita through a Chek server.
+- [Web reader](https://app.chek.page/): Read from your Chek server in a browser.
+- [Privacy policy](https://chek.page/privacy): Local storage, server data and the demo.
+
+## Technical resources
+
+- [Documentation](https://docs.chek.page/): Chek guides and self-hosting instructions.
+- [Source code](https://github.com/readchek): Apps, reading engine and server.

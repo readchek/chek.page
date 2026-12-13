@@ -4,15 +4,29 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#2448e8" />
-    <meta name="description" content="Get help with Chek, or tell us about a problem." />
-    <title>Support — Chek</title>
+    <meta
+      name="description"
+      content="Learn how to add ebooks and comics to Chek, read offline, connect Komga or Kavita through a Chek server and sync your place with the web app."
+    />
+    <meta name="robots" content="max-image-preview:large" />
+    <title>Chek Support — File formats, offline reading and server setup</title>
     <link rel="canonical" href="https://chek.page/support" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Chek" />
     <meta property="og:url" content="https://chek.page/support" />
-    <meta property="og:title" content="Support — Chek" />
-    <meta property="og:description" content="Get help with Chek, or tell us about a problem." />
+    <meta
+      property="og:title"
+      content="Chek Support — File formats, offline reading and server setup"
+    />
+    <meta
+      property="og:description"
+      content="Learn how to add books, read offline, connect a server and sync your place across devices."
+    />
     <meta property="og:image" content="https://chek.page/assets/images/og.jpg" />
+    <meta
+      property="og:image:alt"
+      content="Chek on iPhone showing the library, a comic and a book."
+    />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -23,13 +37,24 @@
     <link rel="apple-touch-icon" href="../public/assets/logos/mark-180.png" sizes="180x180" />
     <link rel="stylesheet" href="./styles.css" />
     <link rel="stylesheet" href="./page.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://chek.page/support",
+        "url": "https://chek.page/support",
+        "name": "Chek Support",
+        "isPartOf": { "@id": "https://chek.page/#website" },
+        "about": [{ "@id": "https://chek.page/#app" }, { "@id": "https://chek.page/#web" }]
+      }
+    </script>
   </head>
   <body>
     <header class="page-header wrap">
       <a class="brand" href="/" aria-label="Chek home"><span>chek</span></a>
     </header>
     <main id="main" class="page wrap">
-      <h1>Support</h1>
+      <h1>Chek Support</h1>
 
       <p>
         Something not working, or a question? Write to
@@ -43,28 +68,54 @@
         >, where every problem with Chek is kept in one list.
       </p>
 
-      <h2>Adding books</h2>
+      <h2 id="formats">Which file formats does Chek support?</h2>
       <p>
-        Open a book from the Files app or the share sheet and choose Chek, or tap Add Books in the
-        Library tab. Chek reads EPUB, PDF, CBZ, CBT, MOBI, AZW3, FB2, plain text and Markdown files.
+        On iPhone and iPad, Chek reads EPUB, PDF, MOBI, AZW3, FictionBook (FB2), plain text and
+        Markdown. For comics and manga, you can also open CBZ and CBT archives.
       </p>
 
-      <h2>Connecting a server</h2>
+      <h2 id="import">How do I add a book or comic?</h2>
       <p>
-        In Settings, tap Connect a Server and enter its address with your name and password. Chek
-        connects to Chek servers, which can also serve your Komga libraries. If the server is on
-        your home network, allow Chek to use the local network when iOS asks. To run your own,
-        follow the <a href="https://docs.chek.page/self-hosting/install/">install guide</a>.
+        In Chek, open the Library tab, tap <strong>Add Books</strong> and choose a file from your
+        device or iCloud Drive. You can also select a file in the Files app and choose Chek from the
+        share sheet.
       </p>
 
-      <h2>The demo</h2>
+      <h2 id="offline">Can I read offline without an account?</h2>
+      <p>
+        Yes. Books you add on iPhone or iPad stay on that device. You can read them without an
+        account, a server or an internet connection. If you read from a server, download the
+        chapters you want before going offline.
+      </p>
+
+      <h2 id="servers">How do I connect Komga or Kavita?</h2>
+      <p>
+        A Chek server connects your Komga or Kavita library to the app. Once you’ve added your
+        library to the server, open Settings in Chek, tap <strong>Connect a Server</strong> and
+        enter your Chek server address, username and password. If the server is on your home
+        network, allow Chek to use the local network when iOS asks. To run your own, follow the
+        <a href="https://docs.chek.page/self-hosting/install/">install guide</a>.
+      </p>
+
+      <h2 id="web">How do I keep my place across devices?</h2>
+      <p>
+        Sign in to the same Chek server on your iPhone, iPad and
+        <a href="https://app.chek.page/">Chek on the web</a>. When you read a book from that server,
+        it saves your place. Books imported only on your device stay local.
+      </p>
+
+      <h2 id="demo">Can I try Chek without setting up a server?</h2>
       <p>
         Tap Try the Demo to read sample books and comics from demo.chek.page without setting
         anything up. The demo ends when you close Chek, and nothing from it is kept.
       </p>
 
-      <h2>Privacy</h2>
-      <p>See <a href="/privacy">what Chek keeps, and what it doesn't</a>.</p>
+      <h2 id="privacy">What data does Chek keep?</h2>
+      <p>
+        Chek keeps local books, reading progress and settings on your device. A server you sign in
+        to receives your progress for books on that server. See the
+        <a href="/privacy">Chek privacy policy</a> for details and deletion instructions.
+      </p>
     </main>
     <footer class="footer">
       <div class="footer-inner wrap">

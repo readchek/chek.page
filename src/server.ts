@@ -12,6 +12,7 @@ const server = Bun.serve({
       return new Response(Bun.file(new URL("../public/assets/logos/favicon.ico", import.meta.url)))
     }
     if (
+      pathname !== "/llms.txt" &&
       pathname !== "/robots.txt" &&
       pathname !== "/sitemap.xml" &&
       !/^\/(?:assets\/(?:fonts|logos|images|video)|extensions)\/[a-zA-Z0-9._-]+$/.test(pathname)

@@ -75,7 +75,7 @@ for await (const name of new Bun.Glob("*").scan(resolve(root, "public/extensions
   if (name.endsWith(".wasm")) immutablePaths.push(`/extensions/${name}`)
 }
 
-for (const name of ["robots.txt", "sitemap.xml"]) {
+for (const name of ["llms.txt", "robots.txt", "sitemap.xml"]) {
   await Bun.write(resolve(dist, name), Bun.file(resolve(root, "public", name)))
 }
 

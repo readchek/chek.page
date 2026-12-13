@@ -573,6 +573,10 @@ button:focus-visible,
   line-height: 0.95;
   text-wrap: balance;
 }
+.feature-copy p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 .feature-copy > p:not(.eyebrow) {
   margin-top: 22px;
   font-size: 19px;
