@@ -15,9 +15,9 @@
   "devDependencies": {
     "@cloudflare/build-output-utils": "0.9.3",
     "@types/bun": "latest",
-    "cf": "^1.0.0-beta.13",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.86.0",
+    "cf": "^1.1.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7"
   },
   "packageManager": "bun@1.4.3"
