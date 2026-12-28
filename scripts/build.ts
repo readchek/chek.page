@@ -47,15 +47,15 @@ for await (const name of new Bun.Glob("*.woff2").scan(resolve(root, "public/asse
 const index = Bun.file(resolve(dist, "index.html"))
 let indexHtml = await index.text()
 for (const shape of ["16x9", "9x16"]) {
-  const poster = Bun.file(resolve(root, `public/assets/video/promo-${shape}-poster.webp`))
+  const poster = Bun.file(resolve(root, `public/assets/video/launch-${shape}-poster.webp`))
   const hash = new Bun.CryptoHasher("sha256")
     .update(await poster.arrayBuffer())
     .digest("hex")
     .slice(0, 12)
-  const posterPath = `/assets/video/promo-${shape}-poster-${hash}.webp`
+  const posterPath = `/assets/video/launch-${shape}-poster-${hash}.webp`
   await Bun.write(resolve(dist, posterPath.slice(1)), poster)
   immutablePaths.push(posterPath)
-  indexHtml = indexHtml.replaceAll(`/assets/video/promo-${shape}-poster.webp`, posterPath)
+  indexHtml = indexHtml.replaceAll(`/assets/video/launch-${shape}-poster.webp`, posterPath)
 }
 await Bun.write(index, indexHtml)
 
