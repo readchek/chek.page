@@ -1287,6 +1287,9 @@ button:focus-visible,
   font-size: 15px;
   color: #fafaf7a6;
 }
+.finale .finale-note + .finale-note {
+  margin-top: 6px;
+}
 .end-mark {
   margin-top: 72px;
   font-size: 15px;

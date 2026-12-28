@@ -8,7 +8,7 @@ On iPhone, iPad and Android, you can import and read files offline without an ac
 
 - [Chek](https://chek.page/): Features, screenshots and app downloads.
 - [File formats and imports](https://chek.page/support#formats): EPUB, PDF, CBZ, CBT, MOBI, AZW3, FB2, plain text and Markdown on iPhone and iPad; EPUB, PDF, CBZ, plain text and Markdown on Android.
-- [Install on Android](https://chek.page/support#android): Download the APK, for Android 9 or later.
+- [Install on Android](https://chek.page/support#android): Download the APK, for Android 9 or later. The Android app is in early beta and looking for testers.
 - [Server setup](https://chek.page/support#servers): Connect Komga or Kavita through a Chek server.
 - [Web reader](https://app.chek.page/): Read from your Chek server in a browser.
 - [Privacy policy](https://chek.page/privacy): Local storage, server data and the demo.
