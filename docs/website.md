@@ -1,7 +1,7 @@
 # Website guide
 
 The landing page is a static site at [chek.page](https://chek.page) that
-introduces the Chek app on the App Store. See [design](design.md) for the visual
+introduces the Chek app on the App Store and Android. See [design](design.md) for the visual
 direction.
 
 ## Local development
@@ -90,12 +90,13 @@ previews. It keeps a fixed name so the absolute URL in the page's meta tags
 stays valid.
 
 The launch film is served from Cloudflare R2 at
-`https://assets.chek.page/chek-promo-16x9.mp4` and `chek-promo-9x16.mp4`, the
-latter for phones held upright, rather than from this repository. Replace those
-files to change the film, keeping it fast-start (`-movflags +faststart`) so it
-streams, and regenerate the posters here. It loads only when
+`https://assets.chek.page/chek-launch-16x9.mp4` and `chek-launch-9x16.mp4`, the
+latter for phones held upright, rather than from this repository. Upload a new
+cut under new names and point the page at them to change the film, keeping it fast-start (`-movflags +faststart`) so it
+streams, and cut new `launch-*-poster.webp` posters here. The 2.0 film's
+`chek-promo-*` files and `promo-*-poster.webp` stay, because the READMEs link them. It loads only when
 it scrolls into view, then plays muted and loops, unless the visitor prefers
-reduced motion or saves data. Its posters are the title frame, 4 seconds in,
+reduced motion or saves data. Its posters are the title frame, 4.8 seconds in,
 and the script sets the one that fits only when the film is near, so neither
 competes with the hero on first load.
 

@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#2448e8" />
-    <title>Chek — Free ebook and comic reader for iPhone, iPad and web</title>
+    <title>Chek — Free ebook and comic reader for iPhone, iPad, Android and web</title>
     <meta name="robots" content="max-image-preview:large" />
     <meta
       name="description"
-      content="Read EPUB, PDF and CBZ files offline on iPhone and iPad with Chek, a free, open-source reader. Connect a Chek server to sync your place with the web app."
+      content="Read EPUB, PDF and CBZ files offline on iPhone, iPad and Android with Chek, a free, open-source reader. Connect a Chek server to sync your place with the web app."
     />
     <link rel="canonical" href="https://chek.page/" />
     <meta name="apple-itunes-app" content="app-id=6761271144" />
@@ -18,7 +18,7 @@
     <meta property="og:title" content="Chek: Books & Comics — Just one more chapter." />
     <meta
       property="og:description"
-      content="A reader for your books and comics, on your iPhone, iPad and the web. Free on the App Store."
+      content="A reader for your books and comics, on your iPhone, iPad, Android and the web. Free, with no account."
     />
     <meta property="og:locale" content="en_US" />
     <meta property="og:image" content="https://chek.page/assets/images/og.jpg" />
@@ -33,7 +33,7 @@
     <meta name="twitter:title" content="Chek: Books & Comics — Just one more chapter." />
     <meta
       name="twitter:description"
-      content="A reader for your books and comics, on your iPhone, iPad and the web. Free on the App Store."
+      content="A reader for your books and comics, on your iPhone, iPad, Android and the web. Free, with no account."
     />
     <meta name="twitter:image" content="https://chek.page/assets/images/og.jpg" />
     <meta
@@ -80,7 +80,11 @@
         "name": "Chek",
         "alternateName": "Chek: Books & Comics",
         "inLanguage": "en",
-        "about": [{ "@id": "https://chek.page/#app" }, { "@id": "https://chek.page/#web" }]
+        "about": [
+          { "@id": "https://chek.page/#app" },
+          { "@id": "https://chek.page/#android" },
+          { "@id": "https://chek.page/#web" }
+        ]
       }
     </script>
     <script type="application/ld+json">
@@ -104,10 +108,28 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "@id": "https://chek.page/#android",
+        "name": "Chek for Android",
+        "alternateName": "Chek",
+        "description": "In early beta. Read ebooks, comics and manga offline on Android phones and tablets, or connect to a Chek server to sync reading progress.",
+        "image": "https://chek.page/assets/images/og.jpg",
+        "isAccessibleForFree": true,
+        "softwareHelp": { "@id": "https://chek.page/support" },
+        "operatingSystem": "Android 9",
+        "applicationCategory": "BookApplication",
+        "url": "https://chek.page/",
+        "downloadUrl": "https://github.com/readchek/app/releases/latest/download/chek-android.apk",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
         "@type": "WebApplication",
         "@id": "https://chek.page/#web",
         "name": "Chek on the web",
-        "description": "Read books and comics from your Chek server in a browser and pick up where you left off on iPhone or iPad.",
+        "description": "Read books and comics from your Chek server in a browser and pick up where you left off on your phone or tablet.",
         "isAccessibleForFree": true,
         "softwareHelp": { "@id": "https://chek.page/support" },
         "operatingSystem": "Any",
@@ -144,6 +166,7 @@
         </nav>
         <a
           class="header-cta"
+          id="header-cta"
           href="https://apps.apple.com/app/chek-books-comics/id6761271144"
           rel="noreferrer"
           >Get the app</a
@@ -155,8 +178,8 @@
       <section class="hero" id="top" aria-labelledby="hero-title">
         <span class="scroll-sentinel" id="scroll-sentinel" aria-hidden="true"></span>
         <div class="hero-copy wrap">
-          <a class="launch-pill" href="https://apps.apple.com/app/chek-books-comics/id6761271144"
-            ><span class="pill-dot" aria-hidden="true"></span>Chek 2.0 is out now on the App Store
+          <a class="launch-pill" href="/support#android"
+            ><span class="pill-dot" aria-hidden="true"></span>New: Chek for Android, in early beta
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg
           ></a>
           <h1 id="hero-title">Just one more chapter.</h1>
@@ -165,34 +188,32 @@
             own files or read from a library server you run.
           </p>
           <div class="hero-actions">
-            <a
-              class="store-button"
-              href="https://apps.apple.com/app/chek-books-comics/id6761271144"
-              rel="noreferrer"
-              ><img
+            <div class="get-bar" role="group" aria-label="Get Chek">
+              <img
+                class="get-icon"
                 src="../public/assets/images/app-icon-256.webp"
                 alt=""
                 width="40"
                 height="40"
-              /><span><small>Download on the</small>App Store</span></a
-            >
-            <a
-              class="ghost-button"
-              href="https://github.com/readchek/app/releases/latest/download/chek-android.apk"
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M11 4h2v9.2l3.3-3.3 1.4 1.4L12 17l-5.7-5.7 1.4-1.4 3.3 3.3zM5 18h14v2H5z"
-                /></svg
-              >Android APK</a
-            >
+              />
+              <a
+                class="get-option"
+                href="https://apps.apple.com/app/chek-books-comics/id6761271144"
+                rel="noreferrer"
+                ><small>App Store</small>iPhone &amp; iPad</a
+              >
+              <a
+                class="get-option get-option-beta"
+                href="https://github.com/readchek/app/releases/latest/download/chek-android.apk"
+                ><small>Early beta</small>Android</a
+              >
+            </div>
             <a class="ghost-button" href="#watch"
               ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" /></svg>Watch
               the film</a
             >
           </div>
-          <p class="hero-meta">
-            Free · iPhone, iPad and Android · <a href="#web">On the web</a> · No account needed
-          </p>
+          <p class="hero-meta">Free · <a href="#web">Also on the web</a> · No account needed</p>
         </div>
 
         <div class="hero-stage" aria-hidden="true">
@@ -391,8 +412,8 @@
             <p class="eyebrow">Books</p>
             <h2 id="books-title">Read your way.</h2>
             <p>
-              Sepia or dark, any size, the font you like. Slide or curl the pages. Close the book
-              anytime and it opens right where you left off.
+              Sepia or dark, any size, the font you like. Swipe or tap to turn the page. Close the
+              book anytime and it opens right where you left off.
             </p>
             <div class="swatches" aria-hidden="true">
               <span class="swatch swatch-light">Aa</span><span class="swatch swatch-sepia">Aa</span
@@ -417,7 +438,7 @@
                 />
                 <img
                   src="../public/assets/images/iphone-appearance-360.webp"
-                  alt="The Secret Garden in Chek's sepia theme, with the Appearance panel offering text size, themes and page turn styles"
+                  alt="The Secret Garden in Chek's sepia theme, with the Appearance panel offering text size and themes"
                   width="1008"
                   height="2056"
                   loading="lazy"
@@ -434,8 +455,8 @@
             <p class="eyebrow">Your own files</p>
             <h2 id="library-title">Every format. One shelf.</h2>
             <p>
-              Open <a href="/support#formats">EPUB, PDF, CBZ and more</a> from Files, iCloud Drive
-              or the share sheet. Read offline without an account.
+              Open <a href="/support#formats">EPUB, PDF, CBZ and more</a> from your files, iCloud
+              Drive, Google Drive or the share sheet. Read offline without an account.
             </p>
             <p class="feature-note">
               Coming from Chibi Manga? Your books move over on their own, and keep your place.
@@ -575,7 +596,7 @@
             <h2 id="servers-title">Your library, at home or away.</h2>
             <p>
               Connect a Chek server you run, and read its libraries on every device. Your place
-              follows you from iPhone to iPad.
+              follows you from phone to tablet to browser.
             </p>
             <ul class="checks">
               <li>Follow a series and hear when a new chapter is out.</li>
@@ -593,7 +614,7 @@
               ></a>
             </div>
             <p class="servers-demo">
-              No server yet? Tap <strong>Try the Demo</strong> in the app, or
+              No server yet? Tap <strong>Open Sample Library</strong> in the app, or
               <a href="https://demo.chek.page/" rel="noreferrer">try it on the web</a>, for a sample
               library of public-domain and Creative Commons books and comics.
             </p>
@@ -604,7 +625,7 @@
                 ><svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6" /></svg
               ></span>
-              <div><strong>Your files</strong><small>On your iPhone or iPad</small></div>
+              <div><strong>Your files</strong><small>On your phone or tablet</small></div>
             </div>
             <div class="source">
               <img
@@ -702,7 +723,7 @@
             <p class="eyebrow">Chek on the web</p>
             <h2 id="web-title">And in any browser.</h2>
             <p>
-              Sign in to your Chek server at app.chek.page and pick up where your iPhone left off.
+              Sign in to your Chek server at app.chek.page and pick up where your phone left off.
               Comics, EPUB, PDF, text and Markdown, your shelves and your sites, on any computer.
             </p>
             <ul class="checks">
@@ -781,7 +802,7 @@
       <section class="watch" id="watch" aria-labelledby="watch-title">
         <div class="watch-inner wrap">
           <div class="watch-heading reveal">
-            <h2 id="watch-title">Thirty seconds of Chek.</h2>
+            <h2 id="watch-title">Forty seconds of Chek.</h2>
             <p>Books, comics and the shelf they live on, in motion.</p>
           </div>
           <div class="film reveal">
@@ -791,16 +812,16 @@
               muted
               loop
               preload="none"
-              data-poster="/assets/video/promo-16x9-poster.webp"
-              data-poster-tall="/assets/video/promo-9x16-poster.webp"
-              aria-label="Chek launch film: the home screen, a comic, a book in sepia, search and a shared family library"
+              data-poster="/assets/video/launch-16x9-poster.webp"
+              data-poster-tall="/assets/video/launch-9x16-poster.webp"
+              aria-label="Chek launch film: every book and comic on one shelf, Chek on iPhone, iPad, Android and the web, a self-hosted library, sources from extensions, and no ads, tracking or account"
             >
               <source
-                src="https://assets.chek.page/chek-promo-9x16.mp4"
+                src="https://assets.chek.page/chek-launch-9x16.mp4"
                 type="video/mp4"
                 media="(max-width: 640px) and (orientation: portrait)"
               />
-              <source src="https://assets.chek.page/chek-promo-16x9.mp4" type="video/mp4" />
+              <source src="https://assets.chek.page/chek-launch-16x9.mp4" type="video/mp4" />
             </video>
             <div class="film-controls">
               <button class="film-button" id="film-play" type="button" aria-pressed="false">
@@ -868,7 +889,7 @@
             >
             <a class="repo" href="https://github.com/readchek/app" target="_blank" rel="noreferrer"
               ><strong>Chek apps</strong
-              ><span>The iPhone, iPad and web apps, in Swift and SolidJS.</span></a
+              ><span>The iPhone, iPad, Android and web apps, in Swift, Kotlin and SolidJS.</span></a
             >
             <a class="repo" href="https://github.com/readchek/chek" target="_blank" rel="noreferrer"
               ><strong>Chek server</strong
@@ -884,7 +905,7 @@
         </div>
       </section>
 
-      <section class="finale" aria-labelledby="finale-title">
+      <section class="finale" id="get" aria-labelledby="finale-title">
         <div class="finale-inner wrap reveal">
           <img
             class="finale-icon"
@@ -896,24 +917,39 @@
           />
           <h2 id="finale-title">Your next chapter is waiting.</h2>
           <p>
-            Free on the App Store, for iPhone and iPad. On Android, install
-            <a href="https://github.com/readchek/app/releases/latest/download/chek-android.apk"
-              >the APK</a
-            >. Or read in your browser at
+            Free, with no account. Or read in your browser at
             <a href="https://app.chek.page/" rel="noreferrer">app.chek.page</a>.
           </p>
-          <a
-            class="store-button"
-            href="https://apps.apple.com/app/chek-books-comics/id6761271144"
-            rel="noreferrer"
-            ><img
+          <div class="get-bar" role="group" aria-label="Get Chek">
+            <img
+              class="get-icon"
               src="../public/assets/images/app-icon-256.webp"
               alt=""
               width="40"
               height="40"
               loading="lazy"
-            /><span><small>Download on the</small>App Store</span></a
-          >
+            />
+            <a
+              class="get-option"
+              href="https://apps.apple.com/app/chek-books-comics/id6761271144"
+              rel="noreferrer"
+              ><small>App Store</small>iPhone &amp; iPad</a
+            >
+            <a
+              class="get-option get-option-beta"
+              href="https://github.com/readchek/app/releases/latest/download/chek-android.apk"
+              ><small>Early beta</small>Android</a
+            >
+          </div>
+          <p class="finale-note">
+            Chek for Android is in early beta and needs testers.
+            <a
+              href="https://github.com/readchek/chek/issues/new/choose"
+              target="_blank"
+              rel="noreferrer"
+              >Tell us what you find</a
+            >.
+          </p>
           <p class="finale-note">Chibi Manga is now Chek.</p>
           <span class="end-mark" aria-hidden="true">つづく</span>
         </div>
