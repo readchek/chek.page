@@ -11,7 +11,7 @@
 </p>
 
 The page introduces [Chek on the App Store](https://apps.apple.com/us/app/chek-books-comics/id6761271144)
-with its real screens and launch film. It also serves the privacy policy and
+and [on Android](https://github.com/readchek/app/releases/latest) with its real screens and launch film. It also serves the privacy policy and
 support pages.
 
 The film itself lives on Cloudflare R2, at

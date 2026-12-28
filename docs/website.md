@@ -1,7 +1,7 @@
 # Website guide
 
 The landing page is a static site at [chek.page](https://chek.page) that
-introduces the Chek app on the App Store. See [design](design.md) for the visual
+introduces the Chek app on the App Store and Android. See [design](design.md) for the visual
 direction.
 
 ## Local development

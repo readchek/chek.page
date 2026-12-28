@@ -1275,7 +1275,11 @@ button:focus-visible,
   font-size: 19px;
   color: #fafaf7d9;
 }
-.finale .store-button {
+.finale-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
   margin-top: 34px;
 }
 .finale .finale-note {
@@ -1465,7 +1469,8 @@ button:focus-visible,
   .launch-pill {
     font-size: 13px;
   }
-  .hero-actions {
+  .hero-actions,
+  .finale-actions {
     flex-direction: column;
     align-items: stretch;
     width: 100%;
