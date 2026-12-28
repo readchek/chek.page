@@ -18,8 +18,8 @@ new IntersectionObserver(([entry]) => header.classList.toggle("is-solid", !entry
 // On Android, the APK comes first and the header button gets it, since the
 // App Store is no use there.
 if (/Android/i.test(navigator.userAgent)) {
-  const apk = document.querySelectorAll<HTMLAnchorElement>("a.store-button[href$='.apk']")
-  for (const link of apk) link.parentElement!.prepend(link)
+  const apk = document.querySelectorAll<HTMLAnchorElement>("a.get-option[href$='.apk']")
+  for (const link of apk) link.parentElement!.querySelector(".get-icon")!.after(link)
   document.querySelector<HTMLAnchorElement>("#header-cta")!.href = apk[0]!.href
 }
 
