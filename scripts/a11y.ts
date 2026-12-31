@@ -59,6 +59,25 @@ const found = await Promise.all(
     return problems
   }),
 )
+
+// The looks above ask for less motion, which hides the button that pauses it.
+const moving = await browser.newPage()
+await moving.goto(new URL("/", server.url).href)
+const running = () =>
+  moving.evaluate(
+    () =>
+      document
+        .getAnimations()
+        .filter(
+          (one) => one.playState === "running" && one.effect?.getTiming().iterations === Infinity,
+        ).length,
+  )
+const pause = moving.getByRole("button", { name: "Pause moving pictures" })
+if ((await running()) === 0) found.push(["/ (moving) nothing moves, so there's nothing to check"])
+await pause.press("Enter")
+if ((await running()) > 0) found.push(["/ (moving) the pause button leaves something moving"])
+await moving.getByRole("button", { name: "Play moving pictures" }).press("Enter")
+if ((await running()) === 0) found.push(["/ (moving) the play button starts nothing"])
 await browser.close()
 await server.stop()
 
