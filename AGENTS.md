@@ -8,6 +8,27 @@ This repository is the static landing page for Chek. Read the
 changing it. Product intent lives in the
 [Chek repository](https://github.com/readchek/chek/blob/main/docs/product.md).
 
+## Build and layout
+
+```sh
+bun install --frozen-lockfile
+bun run dev        # http://127.0.0.1:18357, or set PORT
+bun run lint && bun run format:check && bun run typecheck && bun run build
+```
+
+| Path | Contents |
+| --- | --- |
+| `src/` | The pages, styles, scripts and the development server |
+| `scripts/build.ts` | Builds `dist/` and Cloudflare's prebuilt output |
+| `public/` | Fonts, logos, screenshots and `extensions/index.json` |
+
+- **Every push to `main` deploys chek.page**, so merge only with a maintainer's
+  approval. Changes to public copy need their approval too.
+- Keep `public/extensions/index.json` valid: Chek servers list it by default.
+- Font files are named by their content hash. If one changes, update its name,
+  CSS references and preload links together.
+- Screenshots come from `apple/AppStore` in readchek/app; see the website guide.
+
 ## Scope and conduct
 
 - Complete authorized work end to end. Continue routine, reversible steps without
@@ -31,8 +52,8 @@ changing it. Product intent lives in the
 ## Editing and checks
 
 1. Read affected code and applicable instructions before changing it.
-2. Use `apply_patch` for focused source edits. Do not rewrite source with Python,
-   Perl, sed, or ad hoc JavaScript replacements for convenience.
+2. Make focused edits. Do not rewrite source with Python, Perl, sed, or ad hoc
+   JavaScript replacements for convenience.
 3. Before structural or repeated transformations, check for suitable available
    language-aware codemods. Use them when they fit; otherwise use explicit patches.
    Do not install tooling merely to satisfy this rule.
