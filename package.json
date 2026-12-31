@@ -6,6 +6,7 @@
     "dev": "bun --hot src/server.ts",
     "build": "bun scripts/build.ts",
     "typecheck": "bun check",
+    "test:a11y": "bun scripts/a11y.ts",
     "deploy": "bun run build && cf deploy --prebuilt",
     "lint": "oxlint --deny-warnings .",
     "lint:fix": "oxlint --fix .",
@@ -15,9 +16,11 @@
   "devDependencies": {
     "@cloudflare/build-output-utils": "0.9.3",
     "@types/bun": "latest",
+    "axe-core": "4.14.1",
     "cf": "^1.0.0-beta.13",
     "oxfmt": "^0.73.0",
     "oxlint": "^1.86.0",
+    "playwright-core": "1.66.1",
     "typescript": "^7"
   },
   "packageManager": "bun@1.4.3"

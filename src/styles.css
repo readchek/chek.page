@@ -97,9 +97,10 @@ h3,
 a:focus-visible,
 button:focus-visible,
 [tabindex]:focus-visible {
-  outline: 3px solid #f6bd70;
-  outline-offset: 4px;
-  border-radius: 8px;
+  /* A light ring inside a dark one, so it shows on blue, paper and night. */
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--white);
 }
 .wrap {
   width: min(1200px, calc(100% - 96px));
@@ -532,6 +533,7 @@ button:focus-visible,
 
 /* Formats marquee */
 .formats {
+  position: relative;
   overflow: hidden;
   padding: 22px 0;
   background: var(--ink);
@@ -563,6 +565,46 @@ button:focus-visible,
   margin-left: 56px;
   border-radius: 50%;
   background: var(--blue);
+}
+/* The names fade out before the button rather than running under it. */
+.js .formats::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  right: 0;
+  width: 120px;
+  background: linear-gradient(to right, transparent, var(--ink) 50%);
+}
+.motion-button {
+  z-index: 1;
+  position: absolute;
+  inset-block: 0;
+  right: 16px;
+  display: none;
+  width: 36px;
+  height: 36px;
+  margin-block: auto;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--white);
+}
+.js .motion-button {
+  display: block;
+}
+.motion-button svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: auto;
+  fill: currentColor;
+}
+.still .motion-button .icon-pause,
+html:not(.still) .motion-button .icon-play {
+  display: none;
+}
+.still .marquee,
+.still .hero-stage * {
+  animation-play-state: paused !important;
 }
 @keyframes marquee {
   to {
@@ -804,6 +846,9 @@ button:focus-visible,
   line-height: 0.95;
   text-wrap: balance;
 }
+.servers-copy > .eyebrow {
+  opacity: 1;
+}
 .servers-copy > p:not(.eyebrow) {
   margin-top: 22px;
   font-size: 19px;
@@ -865,7 +910,7 @@ button:focus-visible,
   margin-top: 26px;
   padding: 18px 20px;
   border-radius: 18px;
-  background: #ffffff17;
+  background: #0000001f;
   font-size: 15px;
   line-height: 1.5;
 }
@@ -1160,10 +1205,10 @@ button:focus-visible,
 .icon-sound path:first-child {
   fill: currentColor;
 }
-.film-button[aria-pressed="true"] .icon-play,
-.film-button[aria-pressed="false"] .icon-pause,
-#film-sound[aria-pressed="true"] .icon-muted,
-#film-sound[aria-pressed="false"] .icon-sound {
+.film-button[data-on="true"] .icon-play,
+.film-button[data-on="false"] .icon-pause,
+#film-sound[data-on="true"] .icon-muted,
+#film-sound[data-on="false"] .icon-sound {
   display: none;
 }
 
@@ -1400,6 +1445,10 @@ button:focus-visible,
   }
   .marquee {
     animation: none;
+  }
+  .js .motion-button,
+  .js .formats::after {
+    display: none;
   }
 }
 @keyframes lift {
