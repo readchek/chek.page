@@ -48,8 +48,17 @@ const posterObserver = new IntersectionObserver(
 )
 posterObserver.observe(video)
 
+// The formats strip and the hero's covers never stop moving on their own.
+const motionButton = document.querySelector<HTMLButtonElement>("#motion")!
+motionButton.addEventListener("click", () => {
+  const still = document.documentElement.classList.toggle("still")
+  motionButton.setAttribute("aria-label", still ? "Play moving pictures" : "Pause moving pictures")
+})
+
 function setLabel(button: HTMLButtonElement, pressed: boolean, label: string) {
-  button.setAttribute("aria-pressed", String(pressed))
+  // Not aria-pressed: the label already changes to what the button does next,
+  // and both together read as "Pause, pressed".
+  button.dataset.on = String(pressed)
   button.querySelector(".film-label")!.textContent = label
 }
 video.addEventListener("play", () => setLabel(playButton, true, "Pause"))

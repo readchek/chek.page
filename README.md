@@ -32,6 +32,7 @@ Open [localhost:18357](http://127.0.0.1:18357/). Set `PORT` to use another port.
 
 ```sh
 bun run build
+bun run test:a11y   # axe on the built pages, in Chrome
 ```
 
 The static build is written to `dist/`.
