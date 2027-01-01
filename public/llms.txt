@@ -16,4 +16,6 @@ On iPhone, iPad and Android, you can import and read files offline without an ac
 ## Technical resources
 
 - [Documentation](https://docs.chek.page/): Chek guides and self-hosting instructions.
+- [Use Chek from an AI agent](https://docs.chek.page/api/mcp/): A Chek server serves MCP at `/mcp`, so Claude, Codex and other assistants can search libraries, save reading progress and export chapters.
+- [Documentation for assistants](https://docs.chek.page/llms.txt): The guides as a list for language models.
 - [Source code](https://github.com/readchek): Apps, reading engine and server.
