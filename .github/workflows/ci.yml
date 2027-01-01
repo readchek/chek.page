@@ -1,23 +1,28 @@
 name: CI
 
+# "All checks" is the one check a merge needs.
+#
 # Pushes to other branches are covered by their pull request, so running on
 # both would check every commit twice.
 on:
   push:
     branches: [main]
   pull_request:
+  merge_group:
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
 
 jobs:
   site:
-    name: Lint, type check and build
+    name: All checks
     runs-on: ubuntu-latest
+    # Under half a minute.
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
       # The same Bun as the packageManager field in package.json, since
